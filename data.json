@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:58:48Z",
+ "updated": "2026-12-03T06:38:58Z",
  "games": [
   {
    "t": "2026-08-22T19:30:00Z",
@@ -178,12 +178,8 @@
    "home": false,
    "opp": "Real Sociedad",
    "id": 564855,
-   "odds": {
-    "h": 6.41,
-    "d": 5.45,
-    "a": 1.39,
-    "src": "průměr 20 sázkových kanceláří (The Odds API)"
-   }
+   "rm": 4,
+   "og": 0
   },
   {
    "t": "2026-12-06T15:15:00Z",
@@ -192,9 +188,9 @@
    "opp": "Athletic",
    "id": 564775,
    "odds": {
-    "h": 4.67,
-    "d": 4.32,
-    "a": 1.62,
+    "h": 4.89,
+    "d": 4.45,
+    "a": 1.59,
     "src": "průměr 21 sázkových kanceláří (The Odds API)"
    }
   },
@@ -205,10 +201,10 @@
    "opp": "Arsenal",
    "id": 575280,
    "odds": {
-    "h": 2.17,
-    "d": 3.8,
-    "a": 2.9,
-    "src": "průměr 20 sázkových kanceláří (The Odds API)"
+    "h": 2.18,
+    "d": 3.84,
+    "a": 2.91,
+    "src": "průměr 21 sázkových kanceláří (The Odds API)"
    }
   },
   {
@@ -219,9 +215,9 @@
    "id": 564780,
    "odds": {
     "h": 1.12,
-    "d": 8.58,
-    "a": 15.89,
-    "src": "průměr 14 sázkových kanceláří (The Odds API)"
+    "d": 8.57,
+    "a": 15.9,
+    "src": "průměr 16 sázkových kanceláří (The Odds API)"
    }
   },
   {
@@ -391,26 +387,26 @@
    [
     1,
     "FC Barcelona",
-    13,
+    14,
     0,
     1,
-    39
+    42
    ],
    [
     2,
+    "Real Madrid",
+    12,
+    0,
+    3,
+    36
+   ],
+   [
+    3,
     "Atlético Madrid",
     11,
     1,
-    2,
+    3,
     34
-   ],
-   [
-    3,
-    "Real Madrid",
-    11,
-    0,
-    3,
-    33
    ],
    [
     4,
@@ -433,7 +429,7 @@
     "Real Sociedad",
     7,
     1,
-    6,
+    7,
     22
    ],
    [
@@ -930,5 +926,5 @@
    ]
   ]
  },
- "source": "football-data.org"
+ "source": "football-data.org, The Odds API"
 }
