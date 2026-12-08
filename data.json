@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:08:01Z",
+ "updated": "2026-12-08T17:54:10Z",
  "games": [
   {
    "t": "2026-08-22T19:30:00Z",
@@ -197,9 +197,9 @@
    "opp": "Arsenal",
    "id": 575280,
    "odds": {
-    "h": 2.15,
-    "d": 3.89,
-    "a": 2.97,
+    "h": 2.16,
+    "d": 3.92,
+    "a": 3.02,
     "src": "průměr 23 sázkových kanceláří (The Odds API)"
    }
   },
@@ -210,9 +210,9 @@
    "opp": "Osasuna",
    "id": 564780,
    "odds": {
-    "h": 1.13,
-    "d": 8.86,
-    "a": 16.08,
+    "h": 1.14,
+    "d": 8.57,
+    "a": 15.21,
     "src": "průměr 21 sázkových kanceláří (The Odds API)"
    }
   },
@@ -223,10 +223,10 @@
    "opp": "Deportivo La Coruña",
    "id": 564796,
    "odds": {
-    "h": 7.27,
-    "d": 5.58,
+    "h": 7.69,
+    "d": 5.52,
     "a": 1.31,
-    "src": "průměr 9 sázkových kanceláří (The Odds API)"
+    "src": "průměr 16 sázkových kanceláří (The Odds API)"
    }
   },
   {
@@ -928,5 +928,5 @@
    ]
   ]
  },
- "source": "football-data.org"
+ "source": "football-data.org, The Odds API"
 }
