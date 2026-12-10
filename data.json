@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:17:20Z",
+ "updated": "2026-12-10T22:11:20Z",
  "games": [
   {
    "t": "2026-08-22T19:30:00Z",
@@ -206,10 +206,10 @@
    "opp": "Osasuna",
    "id": 564780,
    "odds": {
-    "h": 1.14,
-    "d": 8.62,
-    "a": 15.27,
-    "src": "průměr 21 sázkových kanceláří (The Odds API)"
+    "h": 1.13,
+    "d": 8.94,
+    "a": 16.2,
+    "src": "průměr 20 sázkových kanceláří (The Odds API)"
    }
   },
   {
@@ -219,9 +219,9 @@
    "opp": "Deportivo La Coruña",
    "id": 564796,
    "odds": {
-    "h": 7.69,
-    "d": 5.52,
-    "a": 1.31,
+    "h": 8.17,
+    "d": 5.7,
+    "a": 1.29,
     "src": "průměr 16 sázkových kanceláří (The Odds API)"
    }
   },
@@ -251,7 +251,13 @@
    "comp": "Liga mistrů",
    "home": true,
    "opp": "LASK",
-   "id": 575282
+   "id": 575282,
+   "odds": {
+    "h": 1.09,
+    "d": 10.25,
+    "a": 17.86,
+    "src": "průměr 14 sázkových kanceláří (The Odds API)"
+   }
   },
   {
    "t": "2027-01-24T00:00:00Z",
@@ -924,5 +930,5 @@
    ]
   ]
  },
- "source": "football-data.org"
+ "source": "football-data.org, The Odds API"
 }
