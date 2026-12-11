@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:36:32Z",
+ "updated": "2026-12-11T23:02:39Z",
  "games": [
   {
    "t": "2026-08-22T19:30:00Z",
@@ -206,10 +206,10 @@
    "opp": "Osasuna",
    "id": 564780,
    "odds": {
-    "h": 1.13,
-    "d": 8.94,
-    "a": 16.2,
-    "src": "průměr 20 sázkových kanceláří (The Odds API)"
+    "h": 1.12,
+    "d": 9.92,
+    "a": 18.09,
+    "src": "průměr 21 sázkových kanceláří (The Odds API)"
    }
   },
   {
@@ -219,8 +219,8 @@
    "opp": "Deportivo La Coruña",
    "id": 564796,
    "odds": {
-    "h": 8.17,
-    "d": 5.7,
+    "h": 8.22,
+    "d": 5.75,
     "a": 1.29,
     "src": "průměr 16 sázkových kanceláří (The Odds API)"
    }
@@ -253,10 +253,10 @@
    "opp": "LASK",
    "id": 575282,
    "odds": {
-    "h": 1.09,
-    "d": 10.25,
-    "a": 17.86,
-    "src": "průměr 14 sázkových kanceláří (The Odds API)"
+    "h": 1.1,
+    "d": 10.6,
+    "a": 18.95,
+    "src": "průměr 16 sázkových kanceláří (The Odds API)"
    }
   },
   {
@@ -424,9 +424,9 @@
     5,
     "Sevilla FC",
     7,
+    5,
     4,
-    4,
-    25
+    26
    ],
    [
     6,
@@ -536,9 +536,9 @@
     19,
     "Elche",
     2,
-    5,
+    6,
     8,
-    11
+    12
    ],
    [
     20,
@@ -930,5 +930,5 @@
    ]
   ]
  },
- "source": "football-data.org"
+ "source": "football-data.org, The Odds API"
 }
