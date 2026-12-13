@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:53:27Z",
+ "updated": "2026-12-13T21:06:17Z",
  "games": [
   {
    "t": "2026-08-22T19:30:00Z",
@@ -206,10 +206,10 @@
    "opp": "Osasuna",
    "id": 564780,
    "odds": {
-    "h": 1.11,
-    "d": 10.06,
-    "a": 18.8,
-    "src": "průměr 21 sázkových kanceláří (The Odds API)"
+    "h": 1.04,
+    "d": 13.61,
+    "a": 53.69,
+    "src": "průměr 15 sázkových kanceláří (The Odds API)"
    }
   },
   {
@@ -219,10 +219,10 @@
    "opp": "Deportivo La Coruña",
    "id": 564796,
    "odds": {
-    "h": 8.24,
-    "d": 5.76,
+    "h": 8.67,
+    "d": 5.83,
     "a": 1.29,
-    "src": "průměr 16 sázkových kanceláří (The Odds API)"
+    "src": "průměr 20 sázkových kanceláří (The Odds API)"
    }
   },
   {
@@ -230,7 +230,13 @@
    "comp": "La Liga",
    "home": true,
    "opp": "Getafe",
-   "id": 564798
+   "id": 564798,
+   "odds": {
+    "h": 1.08,
+    "d": 9.9,
+    "a": 20.1,
+    "src": "průměr 10 sázkových kanceláří (The Odds API)"
+   }
   },
   {
    "t": "2027-01-10T00:00:00Z",
@@ -253,10 +259,10 @@
    "opp": "LASK",
    "id": 575282,
    "odds": {
-    "h": 1.1,
-    "d": 10.6,
-    "a": 19.01,
-    "src": "průměr 16 sázkových kanceláří (The Odds API)"
+    "h": 1.09,
+    "d": 10.41,
+    "a": 18.56,
+    "src": "průměr 15 sázkových kanceláří (The Odds API)"
    }
   },
   {
@@ -408,9 +414,9 @@
     3,
     "Atlético Madrid",
     11,
-    1,
+    2,
     4,
-    34
+    35
    ],
    [
     4,
@@ -430,27 +436,27 @@
    ],
    [
     6,
-    "Villarreal",
-    7,
-    3,
-    6,
-    24
+    "Real Sociedad",
+    8,
+    1,
+    8,
+    25
    ],
    [
     7,
     "Athletic",
     6,
-    5,
+    6,
     4,
-    23
+    24
    ],
    [
     8,
-    "Real Sociedad",
+    "Villarreal",
     7,
-    1,
-    8,
-    22
+    3,
+    6,
+    24
    ],
    [
     9,
@@ -470,19 +476,19 @@
    ],
    [
     11,
+    "Deportivo La Coruña",
+    4,
+    7,
+    5,
+    19
+   ],
+   [
+    12,
     "Osasuna",
     5,
     4,
     6,
     19
-   ],
-   [
-    12,
-    "Deportivo La Coruña",
-    4,
-    6,
-    5,
-    18
    ],
    [
     13,
@@ -504,9 +510,9 @@
     15,
     "Valencia",
     4,
-    4,
+    5,
     7,
-    16
+    17
    ],
    [
     16,
@@ -529,7 +535,7 @@
     "Getafe",
     3,
     4,
-    8,
+    9,
     13
    ],
    [
@@ -930,5 +936,5 @@
    ]
   ]
  },
- "source": "football-data.org"
+ "source": "football-data.org, The Odds API"
 }
