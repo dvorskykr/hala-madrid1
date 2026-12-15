@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:21:57Z",
+ "updated": "2026-12-15T01:00:36Z",
  "games": [
   {
    "t": "2026-08-22T19:30:00Z",
@@ -215,10 +215,10 @@
    "opp": "Deportivo La Coruña",
    "id": 564796,
    "odds": {
-    "h": 8.67,
-    "d": 5.83,
-    "a": 1.29,
-    "src": "průměr 20 sázkových kanceláří (The Odds API)"
+    "h": 8.92,
+    "d": 6.0,
+    "a": 1.28,
+    "src": "průměr 21 sázkových kanceláří (The Odds API)"
    }
   },
   {
@@ -228,10 +228,10 @@
    "opp": "Getafe",
    "id": 564798,
    "odds": {
-    "h": 1.08,
-    "d": 9.9,
-    "a": 20.1,
-    "src": "průměr 10 sázkových kanceláří (The Odds API)"
+    "h": 1.1,
+    "d": 9.47,
+    "a": 20.66,
+    "src": "průměr 14 sázkových kanceláří (The Odds API)"
    }
   },
   {
@@ -256,9 +256,9 @@
    "id": 575282,
    "odds": {
     "h": 1.09,
-    "d": 10.41,
-    "a": 18.56,
-    "src": "průměr 15 sázkových kanceláří (The Odds API)"
+    "d": 10.48,
+    "a": 18.47,
+    "src": "průměr 16 sázkových kanceláří (The Odds API)"
    }
   },
   {
@@ -488,19 +488,19 @@
    ],
    [
     13,
+    "Espanyol",
+    4,
+    6,
+    6,
+    18
+   ],
+   [
+    14,
     "Rayo Vallecano",
     5,
     3,
     8,
     18
-   ],
-   [
-    14,
-    "Espanyol",
-    4,
-    5,
-    6,
-    17
    ],
    [
     15,
@@ -514,9 +514,9 @@
     16,
     "Celta Vigo",
     2,
-    7,
+    8,
     6,
-    13
+    14
    ],
    [
     17,
@@ -932,5 +932,5 @@
    ]
   ]
  },
- "source": "football-data.org"
+ "source": "football-data.org, The Odds API"
 }
