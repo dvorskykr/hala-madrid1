@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:54:57Z",
+ "updated": "2026-12-16T23:51:48Z",
  "games": [
   {
    "t": "2026-08-22T19:30:00Z",
@@ -215,9 +215,9 @@
    "opp": "Deportivo La Coruña",
    "id": 564796,
    "odds": {
-    "h": 9.92,
-    "d": 6.41,
-    "a": 1.25,
+    "h": 10.21,
+    "d": 6.45,
+    "a": 1.24,
     "src": "průměr 21 sázkových kanceláří (The Odds API)"
    }
   },
@@ -229,8 +229,8 @@
    "id": 564798,
    "odds": {
     "h": 1.08,
-    "d": 10.17,
-    "a": 22.4,
+    "d": 10.18,
+    "a": 22.11,
     "src": "průměr 14 sázkových kanceláří (The Odds API)"
    }
   },
@@ -932,5 +932,5 @@
    ]
   ]
  },
- "source": "football-data.org"
+ "source": "football-data.org, The Odds API"
 }
