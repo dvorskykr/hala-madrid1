@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:37:28Z",
+ "updated": "2026-12-29T14:44:53Z",
  "games": [
   {
    "t": "2026-08-22T19:30:00Z",
@@ -225,8 +225,8 @@
    "id": 564798,
    "odds": {
     "h": 1.09,
-    "d": 10.75,
-    "a": 22.77,
+    "d": 10.99,
+    "a": 23.4,
     "src": "průměr 21 sázkových kanceláří (The Odds API)"
    }
   },
@@ -238,13 +238,13 @@
    "id": 564810,
    "odds": {
     "h": 1.06,
-    "d": 12.7,
-    "a": 24.38,
+    "d": 12.76,
+    "a": 24.25,
     "src": "průměr 15 sázkových kanceláří (The Odds API)"
    }
   },
   {
-   "t": "2027-01-17T00:00:00Z",
+   "t": "2027-01-16T20:00:00Z",
    "comp": "La Liga",
    "home": false,
    "opp": "Málaga",
@@ -257,9 +257,9 @@
    "opp": "LASK",
    "id": 575282,
    "odds": {
-    "h": 1.1,
-    "d": 10.47,
-    "a": 17.53,
+    "h": 1.11,
+    "d": 10.38,
+    "a": 17.31,
     "src": "průměr 20 sázkových kanceláří (The Odds API)"
    }
   },
@@ -934,5 +934,5 @@
    ]
   ]
  },
- "source": "football-data.org"
+ "source": "football-data.org, The Odds API"
 }
