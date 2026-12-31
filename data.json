@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:05:22Z",
+ "updated": "2026-12-31T14:08:56Z",
  "games": [
   {
    "t": "2026-08-22T19:30:00Z",
@@ -934,5 +934,5 @@
    ]
   ]
  },
- "source": "football-data.org, The Odds API"
+ "source": "football-data.org"
 }
