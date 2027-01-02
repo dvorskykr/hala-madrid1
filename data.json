@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:33:43Z",
+ "updated": "2027-01-02T13:16:08Z",
  "games": [
   {
    "t": "2026-08-22T19:30:00Z",
@@ -225,8 +225,8 @@
    "id": 564798,
    "odds": {
     "h": 1.08,
-    "d": 12.15,
-    "a": 26.38,
+    "d": 12.08,
+    "a": 25.99,
     "src": "průměr 21 sázkových kanceláří (The Odds API)"
    }
   },
@@ -238,8 +238,8 @@
    "id": 564810,
    "odds": {
     "h": 1.06,
-    "d": 13.7,
-    "a": 25.88,
+    "d": 13.8,
+    "a": 25.95,
     "src": "průměr 15 sázkových kanceláří (The Odds API)"
    }
   },
@@ -258,8 +258,8 @@
    "id": 575282,
    "odds": {
     "h": 1.1,
-    "d": 10.62,
-    "a": 17.75,
+    "d": 10.64,
+    "a": 17.97,
     "src": "průměr 20 sázkových kanceláří (The Odds API)"
    }
   },
@@ -934,5 +934,5 @@
    ]
   ]
  },
- "source": "football-data.org"
+ "source": "football-data.org, The Odds API"
 }
